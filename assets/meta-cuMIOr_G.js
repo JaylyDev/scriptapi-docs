@@ -1,0 +1,1 @@
+import{a as e,r as t,t as n}from"./app-DCzrZUHL.js";var r=JSON.parse(`{"path":"/meta/","title":"Meta","lang":"en-US","frontmatter":{"title":"Meta"},"git":{"updatedTime":1796795329000},"filePathRelative":"meta/index.md"}`),i={name:`index.md`};function a(n,r,i,a,o,s){return e(),t(`div`)}var o=n(i,[[`render`,a]]);export{r as _pageData,o as default};
