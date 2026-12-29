@@ -1,0 +1,1 @@
+import{a as e,r as t,t as n}from"./app-DqmvSsLr.js";var r=JSON.parse(`{"path":"/features/","title":"Features","lang":"en-US","frontmatter":{"title":"Features"},"git":{"updatedTime":1798531387000},"filePathRelative":"features/index.md"}`),i={name:`index.md`};function a(n,r,i,a,o,s){return e(),t(`div`)}var o=n(i,[[`render`,a]]);export{r as _pageData,o as default};
